@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multi-armed bandits</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Многорукие бандиты (Multi‑Armed Bandits)</h1>
+        <p class="subtitle">Нажимайте на автомат A/B/C, чтобы получить случайный выигрыш. Счёт и шаги сбрасываются при обновлении страницы.</p>
+      </header>
+
+      <section class="scoreboard" aria-label="Счёт">
+        <div class="scorecard">
+          <div class="scorecard__label">Счёт</div>
+          <div class="scorecard__value" id="totalScore">0</div>
+        </div>
+        <div class="scorecard">
+          <div class="scorecard__label">Шаги</div>
+          <div class="scorecard__value" id="steps">0</div>
+        </div>
+        <div class="scorecard scorecard--wide">
+          <div class="scorecard__label">Последний выигрыш</div>
+          <div class="scorecard__value" id="lastReward">—</div>
+        </div>
+      </section>
+
+      <section class="machines" aria-label="Игровые автоматы">
+        <button class="machine" type="button" data-machine="A" aria-label="Автомат A">
+          <div class="machine__frame">
+            <img class="machine__img" src="./assets/machines/A-111.png" alt="Игровой автомат" />
+            <div class="machine__overlay">
+              <div class="machine__label">A</div>
+              <div class="machine__reward" data-reward="A">
+                <span class="machine__digit" data-digit="0">0</span>
+                <span class="machine__digit" data-digit="1">0</span>
+                <span class="machine__digit" data-digit="2">0</span>
+              </div>
+            </div>
+          </div>
+        </button>
+
+        <button class="machine" type="button" data-machine="B" aria-label="Автомат B">
+          <div class="machine__frame">
+            <img class="machine__img" src="./assets/machines/B-400.png" alt="Игровой автомат" />
+            <div class="machine__overlay">
+              <div class="machine__label">B</div>
+              <div class="machine__reward" data-reward="B">
+                <span class="machine__digit" data-digit="0">0</span>
+                <span class="machine__digit" data-digit="1">0</span>
+                <span class="machine__digit" data-digit="2">0</span>
+              </div>
+            </div>
+          </div>
+        </button>
+
+        <button class="machine" type="button" data-machine="C" aria-label="Автомат C">
+          <div class="machine__frame">
+            <img class="machine__img" src="./assets/machines/C-200.png" alt="Игровой автомат" />
+            <div class="machine__overlay">
+              <div class="machine__label">C</div>
+              <div class="machine__reward" data-reward="C">
+                <span class="machine__digit" data-digit="0">0</span>
+                <span class="machine__digit" data-digit="1">0</span>
+                <span class="machine__digit" data-digit="2">0</span>
+              </div>
+            </div>
+          </div>
+        </button>
+      </section>
+    </main>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
